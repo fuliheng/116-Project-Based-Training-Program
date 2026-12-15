@@ -1,0 +1,3295 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>課前適性診斷｜青年以戰代訓銜接職場計畫</title>
+    <meta
+      name="description"
+      content="回答 9 題，從六大領域 20 門企業實戰課程中，找出最適合你的那一門，並取得修課路徑建議。"
+    />
+    <meta name="theme-color" content="#2B50FF" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232B50FF'/%3E%3Cpath d='M18 33l10 10 18-22' fill='none' stroke='%23C6F432' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #15120f;
+        --paper: #fff7e6;
+        --card: #ffffff;
+        --muted: #5b544c;
+        --blue: #2b50ff;
+        --lime: #c6f432;
+        --pink: #ff8cbd;
+        --yellow: #ffd60a;
+        --orange: #ff9447;
+        --mint: #45e0b8;
+        --violet: #b9a5ff;
+        --grey: #e8e2d6;
+        --line: 3px;
+        --shadow: 5px 5px 0 var(--ink);
+        --shadow-lg: 8px 8px 0 var(--ink);
+        --font:
+          'PingFang TC', 'Noto Sans TC', 'Noto Sans CJK TC', 'Microsoft JhengHei', 'Heiti TC',
+          system-ui, -apple-system, 'Segoe UI', sans-serif;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        -webkit-text-size-adjust: 100%;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        font-family: var(--font);
+        font-size: 1rem;
+        line-height: 1.65;
+        color: var(--ink);
+        background-color: var(--paper);
+        background-image: radial-gradient(rgba(21, 18, 15, 0.11) 1.2px, transparent 1.2px);
+        background-size: 22px 22px;
+        overflow-x: hidden;
+      }
+
+      main {
+        flex: 1;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      p {
+        margin: 0;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        line-height: 1.25;
+        font-weight: 900;
+        overflow-wrap: anywhere;
+      }
+
+      ul,
+      ol {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      button {
+        font: inherit;
+        color: inherit;
+      }
+
+      svg {
+        flex: none;
+      }
+
+      :focus-visible {
+        outline: 3px solid var(--blue);
+        outline-offset: 3px;
+      }
+
+      [tabindex='-1']:focus {
+        outline: none;
+      }
+
+      .skip {
+        position: absolute;
+        left: 1rem;
+        top: -4rem;
+        z-index: 10;
+        padding: 0.6rem 1rem;
+        background: var(--ink);
+        color: #fff;
+        font-weight: 800;
+        border-radius: 10px;
+      }
+
+      .skip:focus {
+        top: 0.75rem;
+      }
+
+      .wrap {
+        width: min(100% - 2rem, 1040px);
+        margin-inline: auto;
+      }
+
+      .wrap--narrow {
+        width: min(100% - 2rem, 720px);
+      }
+
+      .screen[hidden] {
+        display: none;
+      }
+
+      /* 旋轉的裝飾貼紙會略微超出版面，這裡裁掉，避免手機出現左右捲動。 */
+      .screen {
+        padding-bottom: 3.5rem;
+        overflow-x: hidden;
+        overflow-x: clip;
+        animation: screen-in 0.32s ease-out both;
+      }
+
+      @keyframes screen-in {
+        from {
+          opacity: 0;
+          transform: translateY(14px);
+        }
+      }
+
+      /* ---------- 頁首 ---------- */
+      .topbar {
+        background: var(--card);
+        border-bottom: var(--line) solid var(--ink);
+      }
+
+      .topbar__in {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        min-height: 62px;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.65rem;
+        min-height: 44px;
+        padding: 0;
+        background: none;
+        border: 0;
+        cursor: pointer;
+        text-align: left;
+      }
+
+      .brand__mark {
+        display: grid;
+        place-items: center;
+        width: 38px;
+        height: 38px;
+        background: var(--blue);
+        border: var(--line) solid var(--ink);
+        border-radius: 11px;
+        transform: rotate(-6deg);
+        color: var(--lime);
+      }
+
+      .brand__text {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.2;
+        font-weight: 900;
+      }
+
+      .brand__text small {
+        font-size: 0.78rem;
+        font-weight: 700;
+        color: var(--muted);
+      }
+
+      .topbar__year {
+        flex: none;
+        padding: 0.15rem 0.7rem;
+        background: var(--yellow);
+        border: 2.5px solid var(--ink);
+        border-radius: 999px;
+        font-size: 0.85rem;
+        font-weight: 900;
+      }
+
+      .marquee {
+        overflow: hidden;
+        background: var(--ink);
+        color: var(--lime);
+        font-weight: 900;
+        letter-spacing: 0.04em;
+        white-space: nowrap;
+      }
+
+      .marquee__track {
+        display: inline-flex;
+        padding-block: 0.4rem;
+        animation: marquee 36s linear infinite;
+      }
+
+      .marquee__track span {
+        padding-inline: 1.1rem;
+      }
+
+      .marquee__track span::after {
+        content: '✦';
+        margin-left: 2.2rem;
+        color: var(--pink);
+      }
+
+      @keyframes marquee {
+        to {
+          transform: translateX(-50%);
+        }
+      }
+
+      /* ---------- 按鈕 ---------- */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        min-height: 48px;
+        padding: 0.55rem 1.25rem;
+        background: var(--card);
+        border: var(--line) solid var(--ink);
+        border-radius: 14px;
+        box-shadow: 4px 4px 0 var(--ink);
+        font-weight: 900;
+        text-decoration: none;
+        color: var(--ink);
+        cursor: pointer;
+        transition:
+          transform 0.14s ease,
+          box-shadow 0.14s ease;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      .btn:hover {
+        transform: translate(-2px, -2px);
+        box-shadow: 6px 6px 0 var(--ink);
+      }
+
+      .btn:active {
+        transform: translate(3px, 3px);
+        box-shadow: 1px 1px 0 var(--ink);
+      }
+
+      .btn--primary {
+        background: var(--lime);
+      }
+
+      .btn--blue {
+        background: var(--blue);
+        color: #fff;
+      }
+
+      .btn--xl {
+        min-height: 64px;
+        padding-inline: 1.9rem;
+        border-radius: 18px;
+        box-shadow: var(--shadow);
+        font-size: 1.3rem;
+      }
+
+      .btn--ghost {
+        background: transparent;
+        border-color: transparent;
+        box-shadow: none;
+        padding-inline: 0.5rem;
+      }
+
+      .btn--ghost:hover,
+      .btn--ghost:active {
+        transform: none;
+        box-shadow: none;
+        text-decoration: underline;
+        text-decoration-thickness: 3px;
+      }
+
+      /* ---------- 首頁 ---------- */
+      .hero {
+        display: grid;
+        gap: 2.25rem;
+        align-items: center;
+        padding-block: 2.25rem 1rem;
+      }
+
+      .pill {
+        display: inline-block;
+        padding: 0.2rem 0.85rem;
+        background: var(--card);
+        border: 2.5px solid var(--ink);
+        border-radius: 999px;
+        font-size: 0.9rem;
+        font-weight: 800;
+      }
+
+      .hero__title {
+        margin: 0.9rem 0 1.1rem;
+        font-size: clamp(2.5rem, 10.6vw, 5.1rem);
+        line-height: 1.16;
+        letter-spacing: -0.01em;
+      }
+
+      .hero__title > span {
+        display: block;
+      }
+
+      .mark {
+        display: inline-block;
+        margin-top: 0.12em;
+        padding: 0 0.16em;
+        background: var(--lime);
+        border: var(--line) solid var(--ink);
+        border-radius: 16px;
+        box-shadow: var(--shadow);
+        transform: rotate(-2deg);
+      }
+
+      .hero__lead {
+        max-width: 30em;
+        font-size: 1.12rem;
+        font-weight: 600;
+      }
+
+      .hero__cta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 1rem 1.25rem;
+        margin-top: 1.6rem;
+      }
+
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+      }
+
+      .chips li {
+        padding: 0.15rem 0.7rem;
+        background: var(--card);
+        border: 2.5px solid var(--ink);
+        border-radius: 999px;
+        font-size: 0.88rem;
+        font-weight: 800;
+      }
+
+      .mock {
+        position: relative;
+        width: min(100%, 400px);
+        margin-inline: auto;
+        padding: 1.2rem 0.6rem 1.6rem;
+      }
+
+      .mock__card {
+        background: var(--card);
+        border: var(--line) solid var(--ink);
+        border-radius: 22px;
+        box-shadow: var(--shadow-lg);
+        transform: rotate(3deg);
+        overflow: hidden;
+      }
+
+      .mock__head {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.65rem 0.9rem;
+        background: var(--blue);
+        border-bottom: var(--line) solid var(--ink);
+      }
+
+      .mock__body {
+        display: grid;
+        gap: 0.9rem;
+        padding: 1rem;
+      }
+
+      .mock__lines {
+        display: grid;
+        gap: 0.5rem;
+      }
+
+      .mock__lines i {
+        height: 16px;
+        background: var(--ink);
+        border-radius: 6px;
+      }
+
+      .mock__lines i + i {
+        width: 62%;
+        background: var(--grey);
+      }
+
+      .mock__row {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+
+      .mock__skills {
+        display: grid;
+        gap: 0.4rem;
+        font-size: 0.85rem;
+        font-weight: 800;
+      }
+
+      .mock__skills div {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.6rem;
+      }
+
+      .sticker {
+        position: absolute;
+        padding: 0.2rem 0.8rem;
+        border: var(--line) solid var(--ink);
+        border-radius: 12px;
+        box-shadow: 3px 3px 0 var(--ink);
+        font-weight: 900;
+      }
+
+      .sticker--a {
+        left: 0;
+        bottom: 0.4rem;
+        background: var(--pink);
+        transform: rotate(-8deg);
+      }
+
+      .sticker--b {
+        right: 0.2rem;
+        bottom: -0.3rem;
+        background: var(--mint);
+        transform: rotate(5deg);
+      }
+
+      .burst {
+        position: relative;
+        display: grid;
+        place-items: center;
+        width: 112px;
+        aspect-ratio: 1;
+        font-size: 0.95rem;
+        font-weight: 900;
+        line-height: 1.2;
+        text-align: center;
+        color: var(--ink);
+      }
+
+      .burst svg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        animation: spin 26s linear infinite;
+      }
+
+      .burst path {
+        fill: var(--yellow);
+        stroke: var(--ink);
+        stroke-width: 3;
+        stroke-linejoin: round;
+      }
+
+      .burst span {
+        position: relative;
+      }
+
+      .mock .burst {
+        position: absolute;
+        right: 0.3rem;
+        top: -0.6rem;
+        transform: rotate(10deg);
+      }
+
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      .block {
+        margin-top: 3rem;
+      }
+
+      .section-title {
+        display: flex;
+        align-items: center;
+        gap: 0.7rem;
+        margin-bottom: 1.1rem;
+        font-size: clamp(1.45rem, 5vw, 2rem);
+      }
+
+      .section-title::before {
+        content: '';
+        flex: none;
+        width: 18px;
+        height: 18px;
+        background: var(--pink);
+        border: var(--line) solid var(--ink);
+        border-radius: 5px;
+        transform: rotate(12deg);
+      }
+
+      .domains {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.9rem;
+      }
+
+      .domain {
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+        height: 100%;
+        padding: 0.9rem;
+        background: var(--dc);
+        color: var(--dcf);
+        border: var(--line) solid var(--ink);
+        border-radius: 18px;
+        box-shadow: 4px 4px 0 var(--ink);
+      }
+
+      .domain__count {
+        align-self: flex-start;
+        padding: 0 0.6rem;
+        background: var(--card);
+        color: var(--ink);
+        border: 2.5px solid var(--ink);
+        border-radius: 999px;
+        font-size: 0.85rem;
+        font-weight: 900;
+      }
+
+      .domain__name {
+        font-size: 1.25rem;
+        font-weight: 900;
+        line-height: 1.25;
+      }
+
+      .domain__focus {
+        font-size: 0.88rem;
+        font-weight: 600;
+        line-height: 1.5;
+      }
+
+      .steps {
+        display: grid;
+        gap: 0.9rem;
+        counter-reset: step;
+      }
+
+      .steps li {
+        position: relative;
+        padding: 1rem 1rem 1rem 4.4rem;
+        background: var(--card);
+        border: var(--line) solid var(--ink);
+        border-radius: 18px;
+        box-shadow: 4px 4px 0 var(--ink);
+        counter-increment: step;
+      }
+
+      .steps li::before {
+        content: counter(step);
+        position: absolute;
+        left: 1rem;
+        top: 1rem;
+        display: grid;
+        place-items: center;
+        width: 42px;
+        height: 42px;
+        background: var(--yellow);
+        border: var(--line) solid var(--ink);
+        border-radius: 12px;
+        font-size: 1.3rem;
+        font-weight: 900;
+        transform: rotate(-5deg);
+      }
+
+      .steps b {
+        display: block;
+        font-size: 1.12rem;
+        font-weight: 900;
+      }
+
+      .facts {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0;
+        background: var(--card);
+        border: var(--line) solid var(--ink);
+        border-radius: 22px;
+        box-shadow: var(--shadow);
+        overflow: hidden;
+      }
+
+      .facts li {
+        padding: 1rem;
+        border: 1.5px solid var(--ink);
+        margin: -1.5px;
+      }
+
+      .facts b {
+        display: block;
+        font-size: 1.35rem;
+        font-weight: 900;
+        line-height: 1.3;
+      }
+
+      .facts span {
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: var(--muted);
+      }
+
+      .cta-band {
+        display: grid;
+        justify-items: center;
+        gap: 1rem;
+        padding: 1.75rem 1.25rem;
+        background: var(--blue);
+        color: #fff;
+        border: var(--line) solid var(--ink);
+        border-radius: 24px;
+        box-shadow: var(--shadow-lg);
+        text-align: center;
+      }
+
+      .cta-band h2 {
+        font-size: clamp(1.5rem, 6vw, 2.3rem);
+      }
+
+      /* ---------- 問卷 ---------- */
+      .quiz__top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding-top: 1.1rem;
+      }
+
+      .quiz__count {
+        font-weight: 900;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .progress {
+        display: grid;
+        grid-auto-flow: column;
+        grid-auto-columns: 1fr;
+        gap: 5px;
+        margin-top: 0.4rem;
+      }
+
+      .progress i {
+        height: 14px;
+        background: var(--card);
+        border: 2.5px solid var(--ink);
+        border-radius: 5px;
+        transition: background-color 0.25s ease;
+      }
+
+      .progress i.done {
+        background: var(--ink);
+      }
+
+      .progress i.now {
+        background: var(--accent, var(--lime));
+      }
+
+      .qcard {
+        margin-top: 1.25rem;
+        padding: 1.25rem 1rem 1.1rem;
+        background: var(--card);
+        border: var(--line) solid var(--ink);
+        border-radius: 24px;
+        box-shadow: var(--shadow-lg);
+      }
+
+      .qcard.is-enter {
+        animation: card-in 0.3s ease-out both;
+      }
+
+      @keyframes card-in {
+        from {
+          opacity: 0;
+          transform: translateX(var(--from, 22px));
+        }
+      }
+
+      .qcard__no {
+        display: inline-block;
+        padding: 0 0.75rem;
+        background: var(--accent, var(--lime));
+        border: var(--line) solid var(--ink);
+        border-radius: 10px;
+        font-size: 1.05rem;
+        font-weight: 900;
+        transform: rotate(-4deg);
+      }
+
+      .qcard__title {
+        margin-top: 0.7rem;
+        font-size: clamp(1.45rem, 5.8vw, 2rem);
+      }
+
+      .qcard__hint {
+        margin-top: 0.35rem;
+        font-weight: 600;
+        color: var(--muted);
+      }
+
+      .options {
+        display: grid;
+        gap: 0.75rem;
+        margin-top: 1.1rem;
+      }
+
+      .opt {
+        position: relative;
+        display: flex;
+        align-items: center;
+        gap: 0.8rem;
+        min-height: 60px;
+        padding: 0.7rem 0.9rem;
+        background: var(--card);
+        border: var(--line) solid var(--ink);
+        border-radius: 16px;
+        box-shadow: 4px 4px 0 var(--ink);
+        cursor: pointer;
+        transition:
+          transform 0.14s ease,
+          box-shadow 0.14s ease,
+          background-color 0.14s ease;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      .opt input {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: 0;
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      .opt:hover {
+        transform: translate(-2px, -2px);
+        box-shadow: 6px 6px 0 var(--ink);
+      }
+
+      .opt:active,
+      .opt.is-checked {
+        transform: translate(2px, 2px);
+        box-shadow: 2px 2px 0 var(--ink);
+      }
+
+      .opt.is-checked {
+        background: var(--accent, var(--lime));
+      }
+
+      .opt.is-disabled {
+        cursor: not-allowed;
+        box-shadow: none;
+        transform: none;
+        background: #f6f1e6;
+        color: var(--muted);
+        border-style: dashed;
+      }
+
+      .opt:focus-within {
+        outline: 3px solid var(--blue);
+        outline-offset: 3px;
+      }
+
+      @supports selector(:has(*)) {
+        .opt:focus-within {
+          outline: none;
+        }
+
+        .opt:has(input:focus-visible) {
+          outline: 3px solid var(--blue);
+          outline-offset: 3px;
+        }
+      }
+
+      .opt__badge {
+        flex: none;
+        display: grid;
+        place-items: center;
+        width: 34px;
+        height: 34px;
+        background: var(--paper);
+        border: 2.5px solid var(--ink);
+        border-radius: 10px;
+        font-weight: 900;
+      }
+
+      .opt.is-checked .opt__badge {
+        background: var(--ink);
+        color: #fff;
+      }
+
+      .opt__body {
+        flex: 1;
+        min-width: 0;
+      }
+
+      .opt__label {
+        display: block;
+        font-size: 1.05rem;
+        font-weight: 800;
+        line-height: 1.4;
+      }
+
+      .opt__desc {
+        display: block;
+        font-size: 0.875rem;
+        font-weight: 600;
+        line-height: 1.45;
+        color: var(--muted);
+      }
+
+      .opt.is-checked .opt__desc {
+        color: var(--ink);
+      }
+
+      .opt__check {
+        flex: none;
+        display: grid;
+        place-items: center;
+        width: 28px;
+        height: 28px;
+        background: var(--card);
+        border: 2.5px solid var(--ink);
+        border-radius: 50%;
+      }
+
+      .options--multi .opt__check {
+        border-radius: 8px;
+      }
+
+      .opt__check svg {
+        opacity: 0;
+        transform: scale(0.4);
+        transition:
+          opacity 0.14s ease,
+          transform 0.18s ease;
+      }
+
+      .opt.is-checked .opt__check svg {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      .qcard__foot {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 0.75rem 1rem;
+        margin-top: 1.25rem;
+      }
+
+      .qcard__msg {
+        flex: 1;
+        min-width: 12em;
+        font-weight: 800;
+      }
+
+      .qcard__msg:not(:empty) {
+        padding: 0.35rem 0.75rem;
+        background: var(--yellow);
+        border: 2.5px solid var(--ink);
+        border-radius: 10px;
+      }
+
+      /* ---------- 結果 ---------- */
+      .persona {
+        position: relative;
+        margin-top: 1.5rem;
+        padding: 1.5rem 1.2rem 1.4rem;
+        background: var(--blue);
+        color: #fff;
+        border: var(--line) solid var(--ink);
+        border-radius: 24px;
+        box-shadow: var(--shadow-lg);
+      }
+
+      .persona__kicker {
+        padding-right: 6rem;
+        font-weight: 800;
+      }
+
+      .persona__name {
+        margin: 0.35rem 0 0.45rem;
+        font-size: clamp(2.7rem, 13vw, 5rem);
+        line-height: 1.12;
+      }
+
+      .persona__name span {
+        display: inline-block;
+        padding: 0 0.14em;
+        background: var(--lime);
+        color: var(--ink);
+        border: var(--line) solid var(--ink);
+        border-radius: 16px;
+        box-shadow: var(--shadow);
+        transform: rotate(-2deg);
+      }
+
+      .persona__line {
+        max-width: 30em;
+        margin-top: 0.9rem;
+        font-size: 1.12rem;
+        font-weight: 700;
+      }
+
+      .persona__tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+        margin-top: 1rem;
+      }
+
+      .persona__tags li {
+        padding: 0.15rem 0.8rem;
+        background: var(--card);
+        color: var(--ink);
+        border: 2.5px solid var(--ink);
+        border-radius: 999px;
+        font-size: 0.9rem;
+        font-weight: 800;
+      }
+
+      .persona .burst {
+        position: absolute;
+        right: 0.4rem;
+        top: -1.4rem;
+        width: 96px;
+        transform: rotate(12deg);
+      }
+
+      .lead-note {
+        margin-bottom: 1rem;
+        padding: 0.7rem 0.95rem;
+        background: var(--yellow);
+        border: var(--line) solid var(--ink);
+        border-radius: 14px;
+        font-weight: 700;
+      }
+
+      .course {
+        background: var(--card);
+        border: var(--line) solid var(--ink);
+        border-radius: 22px;
+        box-shadow: var(--shadow);
+        overflow: hidden;
+      }
+
+      .course--top {
+        box-shadow: var(--shadow-lg);
+      }
+
+      .course__head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.65rem 0.9rem;
+        background: var(--dc);
+        color: var(--dcf);
+        border-bottom: var(--line) solid var(--ink);
+      }
+
+      .rank {
+        padding: 0.05rem 0.75rem;
+        background: var(--ink);
+        color: #fff;
+        border-radius: 999px;
+        font-size: 0.9rem;
+        font-weight: 900;
+      }
+
+      .tag {
+        font-weight: 900;
+      }
+
+      .fit {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.25rem;
+        margin-left: auto;
+        padding: 0.05rem 0.7rem 0.05rem 0.4rem;
+        background: var(--card);
+        color: var(--ink);
+        border: 2.5px solid var(--ink);
+        border-radius: 999px;
+        font-size: 0.9rem;
+        font-weight: 900;
+        white-space: nowrap;
+      }
+
+      .fit--match {
+        background: var(--lime);
+      }
+
+      .fit--gap {
+        background: var(--yellow);
+      }
+
+      .fit--diff {
+        background: var(--grey);
+      }
+
+      .course__body {
+        display: grid;
+        gap: 1rem;
+        padding: 1rem;
+      }
+
+      .course__main {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.9rem;
+      }
+
+      .course__text {
+        flex: 1;
+        min-width: 0;
+      }
+
+      .course__name {
+        font-size: 1.2rem;
+      }
+
+      .course--top .course__name {
+        font-size: clamp(1.4rem, 5.6vw, 2rem);
+      }
+
+      .course__blurb {
+        margin-top: 0.4rem;
+        font-weight: 600;
+      }
+
+      .course__meta {
+        display: grid;
+        gap: 0.2rem;
+        margin: 0.6rem 0 0;
+        font-size: 0.93rem;
+      }
+
+      .course__meta div {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.1rem 0.6rem;
+      }
+
+      .course__meta dt {
+        font-weight: 900;
+      }
+
+      .course__meta dd {
+        margin: 0;
+        font-weight: 600;
+      }
+
+      .score {
+        flex: none;
+        display: grid;
+        justify-items: center;
+        align-content: center;
+        width: 84px;
+        aspect-ratio: 1;
+        background: var(--lime);
+        border: var(--line) solid var(--ink);
+        border-radius: 18px;
+        box-shadow: 4px 4px 0 var(--ink);
+        line-height: 1;
+        transform: rotate(4deg);
+      }
+
+      .score__num {
+        font-size: 2rem;
+        font-weight: 900;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .score__num small {
+        font-size: 0.5em;
+      }
+
+      .score__label {
+        margin-top: 0.3rem;
+        font-size: 0.78rem;
+        font-weight: 900;
+      }
+
+      .course--top .score {
+        width: 100px;
+      }
+
+      .course--top .score__num {
+        font-size: 2.5rem;
+      }
+
+      .course__grid {
+        display: grid;
+        gap: 1rem;
+      }
+
+      .box {
+        padding: 0.9rem;
+        background: var(--paper);
+        border: 2.5px solid var(--ink);
+        border-radius: 16px;
+      }
+
+      .box h4 {
+        margin-bottom: 0.55rem;
+        font-size: 1rem;
+      }
+
+      .why {
+        display: grid;
+        gap: 0.45rem;
+      }
+
+      .why li {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.5rem;
+        font-weight: 700;
+        line-height: 1.5;
+      }
+
+      .dot {
+        flex: none;
+        display: grid;
+        place-items: center;
+        width: 24px;
+        height: 24px;
+        margin-top: 0.05rem;
+        background: var(--lime);
+        border: 2.5px solid var(--ink);
+        border-radius: 50%;
+      }
+
+      .dot--warn {
+        background: var(--yellow);
+      }
+
+      .dot--info {
+        background: var(--card);
+      }
+
+      .skills {
+        display: grid;
+        gap: 0.5rem;
+      }
+
+      .skill {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto auto;
+        align-items: center;
+        gap: 0.6rem;
+        font-weight: 800;
+      }
+
+      .skill__status {
+        min-width: 4.6em;
+        text-align: right;
+        font-size: 0.9rem;
+      }
+
+      .meter {
+        display: inline-grid;
+        grid-template-columns: repeat(3, 26px);
+        gap: 4px;
+      }
+
+      .meter i {
+        height: 16px;
+        background: var(--card);
+        border: 2.5px solid var(--ink);
+        border-radius: 5px;
+      }
+
+      .meter i.on {
+        background: var(--blue);
+      }
+
+      .meter i.need {
+        background: repeating-linear-gradient(135deg, var(--yellow) 0 4px, #fff 4px 8px);
+        border-style: dashed;
+      }
+
+      .legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.2rem 1rem;
+        margin-top: 0.65rem;
+        font-size: 0.82rem;
+        font-weight: 700;
+        color: var(--muted);
+      }
+
+      .legend span {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+      }
+
+      .legend .meter {
+        grid-template-columns: 20px;
+      }
+
+      .legend .meter i {
+        height: 13px;
+      }
+
+      .skills-line {
+        font-weight: 700;
+      }
+
+      .guide {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.55rem;
+        padding: 0.75rem 0.9rem;
+        border: 2.5px solid var(--ink);
+        border-radius: 14px;
+        font-weight: 700;
+        line-height: 1.55;
+      }
+
+      .guide--match {
+        background: #e6fbb0;
+      }
+
+      .guide--gap {
+        background: #fff1a8;
+      }
+
+      .guide--diff {
+        background: var(--grey);
+      }
+
+      .guide svg {
+        margin-top: 0.15rem;
+      }
+
+      .course-row {
+        display: grid;
+        gap: 1.1rem;
+        margin-top: 1.1rem;
+      }
+
+      .panel {
+        padding: 1.1rem 1rem;
+        background: var(--card);
+        border: var(--line) solid var(--ink);
+        border-radius: 22px;
+        box-shadow: var(--shadow);
+      }
+
+      .panel > h2 {
+        font-size: 1.35rem;
+      }
+
+      .flow {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem;
+        margin: 0.9rem 0 0.8rem;
+      }
+
+      .flow li {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-weight: 900;
+      }
+
+      .flow b {
+        padding: 0.3rem 0.85rem;
+        background: var(--lime);
+        border: var(--line) solid var(--ink);
+        border-radius: 12px;
+        box-shadow: 3px 3px 0 var(--ink);
+        font-weight: 900;
+      }
+
+      .flow li:nth-child(2) b {
+        background: var(--pink);
+      }
+
+      .panel p {
+        font-weight: 600;
+      }
+
+      .note {
+        margin-top: 0.6rem;
+        font-size: 0.88rem;
+        color: var(--muted);
+      }
+
+      .todo {
+        display: grid;
+        gap: 0.9rem;
+        margin-top: 0.9rem;
+      }
+
+      .todo li {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.6rem;
+      }
+
+      .todo b {
+        display: block;
+        font-weight: 900;
+      }
+
+      .todo span {
+        font-weight: 600;
+      }
+
+      .rounds {
+        display: grid;
+        gap: 0.75rem;
+        margin-top: 1.1rem;
+      }
+
+      .round {
+        padding: 0.8rem 0.9rem;
+        background: var(--paper);
+        border: 2.5px solid var(--ink);
+        border-radius: 16px;
+      }
+
+      .round h3 {
+        font-size: 1.05rem;
+      }
+
+      .round ol {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem;
+        margin-top: 0.5rem;
+      }
+
+      .round li {
+        padding: 0.1rem 0.65rem;
+        background: var(--card);
+        border: 2.5px solid var(--ink);
+        border-radius: 999px;
+        font-size: 0.88rem;
+        font-weight: 800;
+      }
+
+      .round li:first-child {
+        background: var(--yellow);
+      }
+
+      .panels {
+        display: grid;
+        gap: 1.25rem;
+        margin-top: 1.5rem;
+      }
+
+      .all {
+        margin-top: 1.5rem;
+        background: var(--card);
+        border: var(--line) solid var(--ink);
+        border-radius: 22px;
+        box-shadow: var(--shadow);
+      }
+
+      .all summary {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        min-height: 60px;
+        padding: 0.6rem 1rem;
+        font-size: 1.12rem;
+        font-weight: 900;
+        list-style: none;
+        cursor: pointer;
+        border-radius: 19px;
+      }
+
+      .all summary::-webkit-details-marker {
+        display: none;
+      }
+
+      .all summary svg {
+        transition: transform 0.2s ease;
+      }
+
+      .all[open] summary svg {
+        transform: rotate(45deg);
+      }
+
+      .all__body {
+        display: grid;
+        gap: 1.25rem;
+        padding: 0 1rem 1.1rem;
+      }
+
+      .all__group h3 {
+        display: inline-block;
+        padding: 0.1rem 0.75rem;
+        background: var(--dc);
+        color: var(--dcf);
+        border: 2.5px solid var(--ink);
+        border-radius: 999px;
+        font-size: 0.95rem;
+      }
+
+      .all__item {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        gap: 0.3rem 0.75rem;
+        padding: 0.65rem 0;
+        border-bottom: 2px dashed rgba(21, 18, 15, 0.22);
+      }
+
+      .all__item:last-child {
+        border-bottom: 0;
+      }
+
+      .all__name {
+        font-weight: 800;
+        line-height: 1.45;
+      }
+
+      .all__side {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-weight: 900;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .all__side .fit {
+        margin-left: 0;
+        font-size: 0.8rem;
+      }
+
+      .bar {
+        grid-column: 1 / -1;
+        height: 12px;
+        background: var(--card);
+        border: 2.5px solid var(--ink);
+        border-radius: 999px;
+        overflow: hidden;
+      }
+
+      .bar i {
+        display: block;
+        width: var(--w);
+        height: 100%;
+        background: var(--dc);
+        border-right: 2.5px solid var(--ink);
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.8rem;
+        margin-top: 1.6rem;
+      }
+
+      .actions .btn {
+        flex: 1 1 200px;
+      }
+
+      .toast {
+        min-height: 1.65em;
+        margin-top: 0.7rem;
+        font-weight: 800;
+      }
+
+      .fineprint {
+        margin-top: 1rem;
+        font-size: 0.88rem;
+        font-weight: 600;
+        color: var(--muted);
+      }
+
+      /* ---------- 頁尾 ---------- */
+      .foot {
+        padding: 1.4rem 0 1.8rem;
+        background: var(--ink);
+        color: #fff;
+        font-size: 0.88rem;
+        font-weight: 600;
+      }
+
+      .foot p + p {
+        margin-top: 0.3rem;
+        color: #d9d2c5;
+      }
+
+      .noscript {
+        margin: 1.5rem auto;
+        padding: 1rem;
+        background: var(--yellow);
+        border: var(--line) solid var(--ink);
+        border-radius: 14px;
+        font-weight: 800;
+      }
+
+      /* ---------- 寬螢幕 ---------- */
+      @media (min-width: 640px) {
+        .domains {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .steps {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .steps li {
+          padding: 4.2rem 1.1rem 1.1rem;
+        }
+
+        .facts {
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+
+        .qcard {
+          padding: 1.75rem 1.75rem 1.5rem;
+        }
+
+        .persona {
+          padding: 2rem 2rem 1.8rem;
+        }
+
+        .persona .burst {
+          right: 1.5rem;
+          width: 124px;
+        }
+
+        .course__body {
+          padding: 1.4rem;
+        }
+
+        .course-row {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .course-row > :only-child {
+          grid-column: 1 / -1;
+        }
+
+        .rounds {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .panel {
+          padding: 1.4rem;
+        }
+      }
+
+      @media (min-width: 900px) {
+        body {
+          font-size: 1.0625rem;
+        }
+
+        .hero {
+          grid-template-columns: 1.2fr 0.8fr;
+          padding-block: 3.75rem 2rem;
+        }
+
+        .course__grid {
+          grid-template-columns: 1.15fr 0.85fr;
+        }
+
+        .panels {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          align-items: start;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+
+      @media print {
+        .topbar,
+        .actions,
+        .toast,
+        .skip {
+          display: none !important;
+        }
+
+        body {
+          background: #fff;
+        }
+
+        .all:not([open]) {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到主要內容</a>
+
+    <header class="topbar">
+      <div class="wrap topbar__in">
+        <button
+          class="brand"
+          type="button"
+          id="brand-home"
+          aria-label="以戰代訓課前適性診斷，回首頁"
+        >
+          <span class="brand__mark" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              width="22"
+              height="22"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 12.5l4.5 4.5L19 7.5" />
+            </svg>
+          </span>
+          <span class="brand__text">以戰代訓<small>課前適性診斷</small></span>
+        </button>
+        <span class="topbar__year">116 年度</span>
+      </div>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track" id="marquee-track"></div>
+      </div>
+    </header>
+
+    <main id="main">
+      <noscript>
+        <p class="wrap noscript">
+          這個診斷需要開啟 JavaScript 才能作答，請調整瀏覽器設定後重新整理。
+        </p>
+      </noscript>
+
+      <!-- ========== 首頁 ========== -->
+      <section id="screen-intro" class="screen" aria-labelledby="intro-title">
+        <div class="wrap hero">
+          <div>
+            <p>
+              <span class="pill" data-bind="programName">116 年度青年以戰代訓銜接職場計畫</span>
+            </p>
+            <h1 id="intro-title" class="hero__title" tabindex="-1">
+              <span>青年先試做，</span>
+              <span><span class="mark">職涯不繞路。</span></span>
+            </h1>
+            <p class="hero__lead">
+              回答 <span data-bind="questionCount">9</span> 題，從六大領域
+              <span data-bind="courseCount">20</span>
+              門企業實戰課裡，找出最適合你的那一門，順便知道該從基礎班還是進階班開始。
+            </p>
+            <div class="hero__cta">
+              <button class="btn btn--primary btn--xl" type="button" data-action="start">
+                開始診斷
+                <svg
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </button>
+              <ul class="chips" aria-label="診斷說明">
+                <li><span data-bind="questionCount">9</span> 題</li>
+                <li>約 2 分鐘</li>
+                <li>免登入、不留個資</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="mock" aria-hidden="true">
+            <div class="mock__card">
+              <div class="mock__head">
+                <span class="rank">No.1 推薦</span>
+                <span class="fit fit--match">符合</span>
+              </div>
+              <div class="mock__body">
+                <div class="mock__lines"><i></i><i></i></div>
+                <div class="mock__row">
+                  <div class="score">
+                    <span class="score__num">92<small>%</small></span>
+                    <span class="score__label">適配度</span>
+                  </div>
+                  <div class="mock__skills">
+                    <div>
+                      程式
+                      <span class="meter"><i class="on"></i><i class="on"></i><i></i></span>
+                    </div>
+                    <div>
+                      資料
+                      <span class="meter"
+                        ><i class="on"></i><i class="on"></i><i class="on"></i
+                      ></span>
+                    </div>
+                    <div>
+                      生成式 AI
+                      <span class="meter"><i class="on"></i><i class="need"></i><i></i></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="burst" data-burst>
+              <span>2 分鐘<br />找到課</span>
+            </div>
+            <span class="sticker sticker--a">基礎班？</span>
+            <span class="sticker sticker--b">進階班？</span>
+          </div>
+        </div>
+
+        <div class="wrap block">
+          <h2 class="section-title">
+            <span>六大領域、<span data-bind="courseCount">20</span> 門課，哪一門是你的？</span>
+          </h2>
+          <ul class="domains" id="domain-list"></ul>
+        </div>
+
+        <div class="wrap block">
+          <h2 class="section-title">診斷怎麼進行</h2>
+          <ol class="steps">
+            <li>
+              <b>回答 <span data-bind="questionCount">9</span> 題</b>
+              想進的產業、喜歡的工作內容、工具使用程度和可投入的時間。
+            </li>
+            <li>
+              <b>逐門比對</b>
+              把你的答案和每一門課的職務方向、先備能力放在一起比。
+            </li>
+            <li>
+              <b>拿到建議</b>
+              推薦課程、能力落差和修課路徑，一頁看完。
+            </li>
+          </ol>
+        </div>
+
+        <div class="wrap block">
+          <h2 class="section-title">這個計畫在做什麼</h2>
+          <ul class="facts">
+            <li><b>15 小時</b><span>每門課的長度，短時間就能確認方向</span></li>
+            <li><b>企業出題</b><span>拿企業提供的案例實作，業師帶著做</span></li>
+            <li><b>作品佐證</b><span>作品與業師評量可當作求職、申請實習的佐證</span></li>
+            <li><b>實習與就業</b><span>結訓後依意願和職缺條件安排媒合</span></li>
+          </ul>
+        </div>
+
+        <div class="wrap block">
+          <div class="cta-band">
+            <h2>15 小時，讓你看見自己的位置。</h2>
+            <button class="btn btn--primary btn--xl" type="button" data-action="start">
+              開始診斷
+              <svg
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== 問卷 ========== -->
+      <section id="screen-quiz" class="screen" aria-labelledby="q-title" hidden>
+        <div class="wrap wrap--narrow">
+          <div class="quiz__top">
+            <button class="btn btn--ghost" type="button" id="prev-btn"></button>
+            <p class="quiz__count" id="q-count"></p>
+          </div>
+          <div
+            class="progress"
+            id="progress"
+            role="progressbar"
+            aria-label="作答進度"
+            aria-valuemin="1"
+          ></div>
+
+          <form class="qcard" id="q-form" novalidate>
+            <span class="qcard__no" id="q-no" aria-hidden="true"></span>
+            <h1 class="qcard__title" id="q-title" tabindex="-1"></h1>
+            <p class="qcard__hint" id="q-hint"></p>
+            <div
+              class="options"
+              id="q-options"
+              aria-labelledby="q-title"
+              aria-describedby="q-hint"
+            ></div>
+            <div class="qcard__foot">
+              <p class="qcard__msg" id="q-msg" role="status"></p>
+              <button class="btn btn--primary" type="submit" id="next-btn"></button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- ========== 結果 ========== -->
+      <section id="screen-result" class="screen" aria-labelledby="result-title" hidden>
+        <div class="wrap" id="result-root"></div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap">
+        <p data-bind="programName">116 年度青年以戰代訓銜接職場計畫</p>
+        <p>
+          診斷結果僅作修課建議及評選參考，不作為報名資格限制。課程名稱為暫定，實際開課內容以招生簡章為準。
+        </p>
+        <p id="organizer-line" hidden></p>
+      </div>
+    </footer>
+
+    <script>
+      (() => {
+        'use strict';
+
+        /* =====================================================================
+         * 1. 基本設定
+         * ================================================================== */
+        const CONFIG = {
+          programName: '116 年度青年以戰代訓銜接職場計畫',
+          // 報名頁網址。留空就不顯示「前往報名」按鈕。
+          signupUrl: '',
+          // 頁尾的主辦、執行單位文字。留空就不顯示。
+          organizerLine: '',
+          // 跑馬燈標語。
+          slogans: [
+            '青年先試做，職涯不繞路',
+            '15 小時，讓青年看見自己的位置',
+            '企業出題，人才解題',
+            '青年找方向，企業給舞臺',
+          ],
+        };
+
+        /* =====================================================================
+         * 2. 計分參數
+         *    方向分數 = 產業 × weightIndustry + 工作內容 × weightRole + 背景 × weightBackground
+         *    適配度   = 方向分數換算成百分比 − 先備能力落差級數 × gapPenalty
+         * ================================================================== */
+        const SCORING = {
+          weightIndustry: 0.48,
+          weightRole: 0.4,
+          weightBackground: 0.12,
+          // 複選第二個選項也相符時的加分比例
+          secondPickBonus: 0.1,
+          // 產業選「還不確定」時，每門課的產業分數
+          unsureIndustry: 0.6,
+          // 背景選「其他」、背景不在課程建議名單內時的分數
+          backgroundOther: 0.5,
+          backgroundMiss: 0.35,
+          // 先備能力每差 1 級扣幾個百分點
+          gapPenalty: 8,
+          // 方向分數低於這個值，判定為「方向不同」
+          directionThreshold: 0.58,
+          // 適配度低於這個值不列入推薦；最多推薦幾門
+          minRecommendPct: 40,
+          maxRecommend: 3,
+        };
+
+        /* =====================================================================
+         * 3. 六大領域
+         * ================================================================== */
+        const DOMAINS = {
+          AI: {
+            name: 'AI 人工智慧',
+            focus: 'AI Agent、大型語言模型與資料應用',
+            bg: 'var(--blue)',
+            fg: '#fff',
+          },
+          BIO: {
+            name: '生技',
+            focus: '藥廠商業實務、醫藥行銷與市場准入',
+            bg: 'var(--mint)',
+            fg: 'var(--ink)',
+          },
+          MED: {
+            name: '智慧醫療',
+            focus: '數位病理、醫療影像 AI 與電腦視覺',
+            bg: 'var(--pink)',
+            fg: 'var(--ink)',
+          },
+          ICT: {
+            name: '資通訊',
+            focus: '後端與資料工程、金融科技系統、串流雲端與電商數據',
+            bg: 'var(--violet)',
+            fg: 'var(--ink)',
+          },
+          FIN: {
+            name: '金融服務',
+            focus: '儲備幹部、證券交易與金融專案實作',
+            bg: 'var(--yellow)',
+            fg: 'var(--ink)',
+          },
+          ART: {
+            name: '美妝藝文',
+            focus: '美業數位商業、美妝數據行銷與媒體內容企劃',
+            bg: 'var(--orange)',
+            fg: 'var(--ink)',
+          },
+        };
+
+        /* =====================================================================
+         * 4. 能力量尺（0 至 3 級），對應問卷第 5 至 7 題的選項順序
+         * ================================================================== */
+        const SKILLS = {
+          code: { name: '程式' },
+          data: { name: '資料處理' },
+          genai: { name: '生成式 AI' },
+        };
+
+        /* =====================================================================
+         * 5. 課程資料
+         *    name       課程名稱（暫定）
+         *    company    開課企業。核定後填入名稱才會顯示，留空就不顯示。
+         *    blurb      一句話說明
+         *    jobs       對應職務方向
+         *    industry   對應問卷「想進的產業」各選項的相符程度（0 至 1）
+         *    role       對應問卷「喜歡的工作內容」各選項的相符程度（0 至 1）
+         *    background 有幫助的學習背景
+         *    need       建議先備能力（0 至 3 級）
+         *
+         *    blurb、jobs、need 與各項相符程度是依課程名稱推估的初稿，
+         *    課程企劃核定後，請依開課企業提供的職缺條件更新。
+         * ================================================================== */
+        const COURSES = [
+          {
+            id: 'ai-1',
+            domain: 'AI',
+            name: 'AI Agent 與 LLM 應用開發：資安情境實作',
+            company: '',
+            blurb: '用大型語言模型和 AI Agent，解決資安情境裡的實際問題。',
+            jobs: 'AI 應用工程師、資安工程師',
+            industry: { ai: 1, sw: 0.6 },
+            role: { build: 1, model: 0.6 },
+            background: ['cs'],
+            need: { code: 2, data: 1, genai: 2 },
+          },
+          {
+            id: 'ai-2',
+            domain: 'AI',
+            name: '電信大數據 × AI 建模：NLP 與多標籤分類實作',
+            company: '',
+            blurb: '拿電信大數據練自然語言處理和多標籤分類建模。',
+            jobs: '資料科學家、機器學習工程師',
+            industry: { ai: 1, sw: 0.5 },
+            role: { model: 1, analyze: 0.7, build: 0.4 },
+            background: ['cs', 'stat'],
+            need: { code: 2, data: 2, genai: 1 },
+          },
+          {
+            id: 'ai-3',
+            domain: 'AI',
+            name: '金融 AI Agent 應用：從資料分析到多代理協作',
+            company: '',
+            blurb: '從資料分析一路做到多代理協作的金融 AI 應用。',
+            jobs: 'AI 應用工程師、金融數據分析師',
+            industry: { ai: 1, fin: 0.8 },
+            role: { build: 0.8, analyze: 0.8, model: 0.6 },
+            background: ['cs', 'stat', 'biz'],
+            need: { code: 1, data: 2, genai: 2 },
+          },
+          {
+            id: 'ai-4',
+            domain: 'AI',
+            name: '生成式 AI 應用與 AI Agent 實務',
+            company: '',
+            blurb: '從生成式 AI 應用入手，動手做出自己的 AI Agent。',
+            jobs: 'AI 應用工程師、AI 產品企劃',
+            industry: { ai: 1, sw: 0.5 },
+            role: { build: 0.8, model: 0.5, analyze: 0.3, people: 0.3 },
+            background: ['cs', 'stat'],
+            need: { code: 1, data: 1, genai: 1 },
+          },
+          {
+            id: 'ai-5',
+            domain: 'AI',
+            name: 'AI 防詐與信任科技：資料驅動的風險管理',
+            company: '',
+            blurb: '用資料找出詐騙樣態，練習風險管理的判斷。',
+            jobs: '風險分析師、資料分析師',
+            industry: { ai: 0.9, fin: 0.5, sw: 0.3 },
+            role: { analyze: 1, model: 0.6, people: 0.3 },
+            background: ['stat', 'cs', 'biz'],
+            need: { code: 1, data: 2, genai: 1 },
+          },
+          {
+            id: 'ai-6',
+            domain: 'AI',
+            name: 'AI 網紅行銷數據實戰',
+            company: '',
+            blurb: '用 AI 和數據挑選網紅、規劃行銷策略。',
+            jobs: '數位行銷企劃、行銷數據分析師',
+            industry: { ecom: 0.9, media: 0.8, ai: 0.6, brand: 0.3 },
+            role: { market: 1, analyze: 0.8, create: 0.5 },
+            background: ['biz', 'art'],
+            need: { code: 0, data: 1, genai: 1 },
+          },
+          {
+            id: 'bio-1',
+            domain: 'BIO',
+            name: '藥廠商業實務：醫藥行銷與市場准入',
+            company: '',
+            blurb: '認識藥廠的商業運作，演練醫藥行銷和市場准入。',
+            jobs: '醫藥行銷專員、市場准入專員',
+            industry: { med: 1 },
+            role: { people: 1, market: 0.9 },
+            background: ['life', 'biz'],
+            need: { code: 0, data: 0, genai: 0 },
+          },
+          {
+            id: 'med-1',
+            domain: 'MED',
+            name: '數位病理與醫療影像 AI 實務',
+            company: '',
+            blurb: '認識數位病理流程，動手做醫療影像 AI。',
+            jobs: '醫療 AI 工程師、醫療影像分析人員',
+            industry: { med: 1, ai: 0.7 },
+            role: { model: 1, analyze: 0.6, build: 0.4 },
+            background: ['life', 'cs', 'stat'],
+            need: { code: 1, data: 2, genai: 1 },
+          },
+          {
+            id: 'med-2',
+            domain: 'MED',
+            name: 'AI 醫療影像與電腦視覺實作',
+            company: '',
+            blurb: '用電腦視覺技術實作醫療影像的 AI 模型。',
+            jobs: '電腦視覺工程師、醫療 AI 工程師',
+            industry: { med: 1, ai: 0.8 },
+            role: { model: 1, build: 0.7 },
+            background: ['cs', 'stat', 'life'],
+            need: { code: 2, data: 2, genai: 1 },
+          },
+          {
+            id: 'med-3',
+            domain: 'MED',
+            name: 'AI 腫瘤影像自動圈選與臨床導入實務',
+            company: '',
+            blurb: '了解 AI 圈選腫瘤影像的做法，以及導入臨床要過哪些關。',
+            jobs: '醫療 AI 產品專員、臨床應用專員',
+            industry: { med: 1, ai: 0.6 },
+            role: { model: 0.7, people: 0.6, analyze: 0.5 },
+            background: ['life', 'cs'],
+            need: { code: 1, data: 1, genai: 1 },
+          },
+          {
+            id: 'ict-1',
+            domain: 'ICT',
+            name: '大型服務的後端與資料工程實戰',
+            company: '',
+            blurb: '實作大流量服務背後的後端系統和資料工程。',
+            jobs: '後端工程師、資料工程師',
+            industry: { sw: 1, ai: 0.5 },
+            role: { build: 1, analyze: 0.4 },
+            background: ['cs'],
+            need: { code: 2, data: 2, genai: 1 },
+          },
+          {
+            id: 'ict-2',
+            domain: 'ICT',
+            name: '金融科技系統開發：微服務與網路銀行實作',
+            company: '',
+            blurb: '用微服務架構實作網路銀行等金融科技系統。',
+            jobs: '後端工程師、金融科技系統工程師',
+            industry: { sw: 1, fin: 0.8, ai: 0.4 },
+            role: { build: 1, people: 0.3 },
+            background: ['cs'],
+            need: { code: 2, data: 1, genai: 1 },
+          },
+          {
+            id: 'ict-3',
+            domain: 'ICT',
+            name: '串流與雲端軟體開發實戰',
+            company: '',
+            blurb: '開發串流服務和雲端軟體，體驗產品團隊的開發流程。',
+            jobs: '軟體工程師、雲端工程師',
+            industry: { sw: 1, media: 0.5, ai: 0.4 },
+            role: { build: 1 },
+            background: ['cs'],
+            need: { code: 2, data: 1, genai: 1 },
+          },
+          {
+            id: 'ict-4',
+            domain: 'ICT',
+            name: '電商營運專案：數據分析與廣告優化',
+            company: '',
+            blurb: '做一個電商營運專案，用數據分析成效、優化廣告。',
+            jobs: '電商營運專員、廣告優化師',
+            industry: { ecom: 1, sw: 0.3 },
+            role: { analyze: 1, market: 0.9, people: 0.4 },
+            background: ['biz', 'stat'],
+            need: { code: 0, data: 1, genai: 1 },
+          },
+          {
+            id: 'fin-1',
+            domain: 'FIN',
+            name: '金融儲備幹部職務與跨部門業務實務',
+            company: '',
+            blurb: '認識金融儲備幹部在做什麼，演練跨部門的業務實務。',
+            jobs: '金融儲備幹部（MA）',
+            industry: { fin: 1 },
+            role: { people: 1, analyze: 0.3 },
+            background: ['biz'],
+            need: { code: 0, data: 1, genai: 0 },
+          },
+          {
+            id: 'fin-2',
+            domain: 'FIN',
+            name: '證券投資與交易實務入門',
+            company: '',
+            blurb: '從零認識證券投資和交易實務。',
+            jobs: '證券營業員、投資研究助理',
+            industry: { fin: 1 },
+            role: { analyze: 0.9, people: 0.7 },
+            background: ['biz', 'stat'],
+            need: { code: 0, data: 1, genai: 0 },
+          },
+          {
+            id: 'fin-3',
+            domain: 'FIN',
+            name: '金融專案實作：從需求分析到方案設計',
+            company: '',
+            blurb: '做一個金融專案，從需求分析走到方案設計。',
+            jobs: '金融專案企劃、商業分析師',
+            industry: { fin: 1 },
+            role: { people: 1, analyze: 0.7 },
+            background: ['biz'],
+            need: { code: 0, data: 1, genai: 1 },
+          },
+          {
+            id: 'art-1',
+            domain: 'ART',
+            name: '美業數位商業實戰課程',
+            company: '',
+            blurb: '用美妝品牌的實際案例，學數位商業怎麼經營。',
+            jobs: '品牌行銷專員、電商營運專員',
+            industry: { brand: 1, ecom: 0.7 },
+            role: { market: 1, people: 0.6, create: 0.4 },
+            background: ['biz', 'art'],
+            need: { code: 0, data: 0, genai: 1 },
+          },
+          {
+            id: 'art-2',
+            domain: 'ART',
+            name: 'Beauty × IT 美妝數據行銷實戰：掌握以消費者為中心的品牌洞察',
+            company: '',
+            blurb: '用數據讀懂美妝消費者，轉成品牌行銷的洞察。',
+            jobs: '消費者洞察分析人員、品牌行銷企劃',
+            industry: { brand: 1, ecom: 0.7 },
+            role: { market: 1, analyze: 0.9 },
+            background: ['biz', 'art', 'stat'],
+            need: { code: 0, data: 1, genai: 1 },
+          },
+          {
+            id: 'art-3',
+            domain: 'ART',
+            name: 'AI 內容企劃與媒體實務',
+            company: '',
+            blurb: '用 AI 工具做內容企劃，體驗媒體產製的流程。',
+            jobs: '內容企劃、社群編輯',
+            industry: { media: 1, ai: 0.4 },
+            role: { create: 1, market: 0.6 },
+            background: ['art'],
+            need: { code: 0, data: 0, genai: 1 },
+          },
+        ];
+
+        /* =====================================================================
+         * 6. 問卷題目
+         *    type       single 單選、multi 複選（max 為上限）
+         *    exclusive  選了就不能再選其他選項
+         *    選項的 id 會被課程資料引用：改 id 時要一起改課程的 industry、role、background。
+         *    code、data、genai 三題的選項順序就是能力 0 至 3 級，不要調換順序。
+         * ================================================================== */
+        const QUESTIONS = [
+          {
+            id: 'status',
+            type: 'single',
+            title: '你現在的狀態比較像哪一種？',
+            options: [
+              { id: 'student', label: '在學中，想找實習' },
+              { id: 'grad', label: '快畢業或剛畢業，在找第一份工作' },
+              { id: 'working', label: '已經在工作，想把技能升級' },
+              { id: 'switch', label: '想換跑道，轉進新領域' },
+              { id: 'explore', label: '還在探索，想先看看職場長怎樣' },
+            ],
+          },
+          {
+            id: 'industry',
+            type: 'multi',
+            max: 2,
+            title: '你最想進哪個產業？',
+            options: [
+              { id: 'ai', label: 'AI 人工智慧', desc: 'AI Agent、大型語言模型、資料應用' },
+              { id: 'sw', label: '軟體與網路服務', desc: '後端、雲端、串流平台' },
+              { id: 'med', label: '醫療與生技', desc: '醫療影像、數位病理、藥廠' },
+              { id: 'fin', label: '金融', desc: '銀行、證券、金融科技' },
+              { id: 'ecom', label: '電商與數位行銷', desc: '電商營運、廣告投放、網紅行銷' },
+              { id: 'brand', label: '美妝與品牌', desc: '美業數位商業、品牌洞察' },
+              { id: 'media', label: '媒體與內容', desc: '內容企劃、社群經營' },
+              { id: 'unsure', label: '還不確定，都想看看', exclusive: true },
+            ],
+          },
+          {
+            id: 'role',
+            type: 'multi',
+            max: 2,
+            title: '哪種工作內容最讓你有成就感？',
+            options: [
+              { id: 'build', label: '寫程式，把系統或產品做出來', short: '寫程式做產品' },
+              { id: 'model', label: '訓練模型，讓 AI 判斷得更準', short: '訓練 AI 模型' },
+              { id: 'analyze', label: '分析資料，找出數字背後的答案', short: '分析資料' },
+              { id: 'market', label: '做行銷企劃，把產品或品牌推出去', short: '行銷企劃' },
+              { id: 'people', label: '跟人溝通協調，談業務、管專案', short: '溝通協調、管專案' },
+              { id: 'create', label: '做內容，寫文案、拍影片、說故事', short: '內容創作' },
+            ],
+          },
+          {
+            id: 'background',
+            type: 'single',
+            title: '你的主修或專長背景是？',
+            options: [
+              { id: 'cs', label: '資訊、電機、工程' },
+              { id: 'stat', label: '數學、統計、資料科學' },
+              { id: 'biz', label: '商管、財金、經濟' },
+              { id: 'life', label: '醫藥、生科、護理' },
+              { id: 'art', label: '設計、傳播、人文社會' },
+              { id: 'other', label: '其他' },
+            ],
+          },
+          {
+            id: 'code',
+            type: 'single',
+            title: '你的程式能力到哪裡？',
+            options: [
+              { id: 'c0', label: '沒寫過程式' },
+              { id: 'c1', label: '學過基礎語法', desc: '例如上過 Python 入門課' },
+              { id: 'c2', label: '能自己完成一個小專案' },
+              { id: 'c3', label: '有開發相關的實習或工作經驗' },
+            ],
+          },
+          {
+            id: 'data',
+            type: 'single',
+            title: '你處理資料的程度？',
+            options: [
+              { id: 'd0', label: '只用過基本的試算表' },
+              { id: 'd1', label: '會做樞紐分析和圖表' },
+              { id: 'd2', label: '會用 SQL 或 Python 整理資料' },
+              { id: 'd3', label: '做過統計分析或機器學習建模' },
+            ],
+          },
+          {
+            id: 'genai',
+            type: 'single',
+            title: '你平常怎麼用生成式 AI？',
+            options: [
+              { id: 'g0', label: '幾乎沒用過' },
+              { id: 'g1', label: '偶爾拿來問問題' },
+              { id: 'g2', label: '每天都用，會調整提示詞拿到想要的結果' },
+              { id: 'g3', label: '串過 API，或做過自動化流程、AI Agent' },
+            ],
+          },
+          {
+            id: 'intent',
+            type: 'single',
+            title: '你想怎麼參加這個計畫？',
+            options: [
+              { id: 'zero', label: '我是零基礎，想先了解這個產業' },
+              { id: 'skilled', label: '我已經有相關技能，想直接挑戰企業實務題' },
+              { id: 'deep', label: '我想從基礎一路學到進階' },
+              { id: 'alumni', label: '我是 114 或 115 年度的完訓學員，想再升級' },
+            ],
+          },
+          {
+            id: 'time',
+            type: 'single',
+            title: '每門課 15 小時，你能投入多少時間？',
+            hint: '出席達課程總時數 80% 並通過課程評核，才算完訓。',
+            options: [
+              { id: 'full', label: '可以全程參與' },
+              { id: 'most', label: '可以出席八成以上' },
+              { id: 'some', label: '可能會缺課超過兩成' },
+              { id: 'unsure', label: '時間還不確定' },
+            ],
+          },
+        ];
+
+        /* =====================================================================
+         * 7. 結果頁文案
+         * ================================================================== */
+        const PERSONAS = {
+          build: { name: '系統建築師', line: '想法到了你手上，就會變成能跑的東西。' },
+          model: { name: '模型訓練師', line: '你想知道 AI 為什麼這樣判斷，還想讓它判得更準。' },
+          analyze: { name: '數據偵探', line: '數字裡藏的線索，逃不過你的眼睛。' },
+          market: { name: '品牌推手', line: '你知道怎麼讓對的人看見對的東西。' },
+          people: { name: '專案領航員', line: '把人、事、資源兜在一起，是你的強項。' },
+          create: { name: '故事製造機', line: '你腦中的點子，總能變成讓人停下來看的內容。' },
+        };
+
+        const FIT = {
+          match: { label: '符合', icon: 'check' },
+          gap: { label: '部分落差', icon: 'alert' },
+          diff: { label: '方向不同', icon: 'swap' },
+        };
+
+        const STATUS_TIPS = {
+          student:
+            '第一梯次 5 至 6 月上課，結訓後可銜接 7 至 8 月的暑期實習。想找暑期實習，優先看第一梯次。',
+          grad: '結訓後，計畫團隊會依你的意願、評量結果和企業職缺條件，安排面談或轉介。',
+          working: '課程由企業出題、業師帶做，作品與業師評量可當作日後求職或轉換職務的佐證。',
+          switch:
+            '課程會介紹對應職務的工作內容和先備能力，適合用來評估這條新跑道；作品與業師評量可當作轉職佐證。',
+          explore: '先挑入門門檻低的課，花 15 小時實際做一次企業題目，就知道這條路適不適合你。',
+        };
+
+        const TIME_TIPS = {
+          full: {
+            warn: false,
+            title: '時間沒問題',
+            text: '每門課 15 小時。出席達課程總時數 80% 並通過課程評核，就算完訓。',
+          },
+          most: {
+            warn: false,
+            title: '出席剛好過門檻，先把時段排開',
+            text: '完訓門檻是出席達課程總時數 80% 並通過課程評核。15 小時的課最多只能缺 3 小時。',
+          },
+          some: {
+            warn: true,
+            title: '先確認時段再報名',
+            text: '完訓門檻是出席達課程總時數 80%，15 小時的課最多只能缺 3 小時。缺課超過就拿不到結訓證書，建議挑時間能配合的梯次。',
+          },
+          unsure: {
+            warn: false,
+            title: '時段公布後再確認一次',
+            text: '各門課的上課時段會寫在招生簡章。完訓門檻是出席達課程總時數 80% 並通過課程評核。',
+          },
+        };
+
+        const ROUNDS = [
+          {
+            name: '第一梯次',
+            steps: ['4 月招生', '5 至 6 月上課', '結訓後可銜接 7 至 8 月暑期實習'],
+          },
+          {
+            name: '第二梯次',
+            steps: ['6 至 7 月招生', '8 至 10 月上課', '結訓後安排學期間實習或就業媒合'],
+          },
+        ];
+
+        const TIER_NOTE =
+          '基礎班與進階班是部分主題的試辦，以 AI 人工智慧、資通訊類優先；沒有分級的課程每門 15 小時。實際開班方式以招生簡章為準。';
+
+        /* =====================================================================
+         * 8. 計分
+         * ================================================================== */
+        const DIRECTION_MAX =
+          (SCORING.weightIndustry + SCORING.weightRole) * (1 + SCORING.secondPickBonus) +
+          SCORING.weightBackground;
+
+        const SKILL_KEYS = Object.keys(SKILLS);
+        const questionById = Object.fromEntries(QUESTIONS.map((q) => [q.id, q]));
+
+        function optionOf(questionId, optionId) {
+          return questionById[questionId].options.find((o) => o.id === optionId);
+        }
+
+        // 從複選答案中挑出與課程最相符的一項，第二項也相符時再加一點分。
+        function pickScore(weights, ids) {
+          const ranked = ids.map((id) => ({ id, w: weights[id] || 0 })).sort((a, b) => b.w - a.w);
+          if (!ranked.length) return { score: 0, best: null, bestWeight: 0 };
+          const second = ranked[1] ? ranked[1].w * SCORING.secondPickBonus : 0;
+          return {
+            score: ranked[0].w + second,
+            best: ranked[0].w > 0 ? ranked[0].id : null,
+            bestWeight: ranked[0].w,
+          };
+        }
+
+        function buildProfile(source) {
+          const level = (id) => questionById[id].options.findIndex((o) => o.id === source[id][0]);
+          return {
+            status: source.status[0],
+            industries: source.industry,
+            unsureIndustry: source.industry.includes('unsure'),
+            roles: source.role,
+            background: source.background[0],
+            levels: { code: level('code'), data: level('data'), genai: level('genai') },
+            intent: source.intent[0],
+            time: source.time[0],
+          };
+        }
+
+        function scoreCourse(course, profile) {
+          const industry = profile.unsureIndustry
+            ? { score: SCORING.unsureIndustry, best: null, bestWeight: 0 }
+            : pickScore(course.industry, profile.industries);
+          const role = pickScore(course.role, profile.roles);
+          const backgroundHit = course.background.includes(profile.background);
+          let background = SCORING.backgroundMiss;
+          if (backgroundHit) background = 1;
+          else if (profile.background === 'other') background = SCORING.backgroundOther;
+
+          const direction =
+            industry.score * SCORING.weightIndustry +
+            role.score * SCORING.weightRole +
+            background * SCORING.weightBackground;
+
+          const gaps = {};
+          let gapTotal = 0;
+          SKILL_KEYS.forEach((key) => {
+            gaps[key] = Math.max(0, course.need[key] - profile.levels[key]);
+            gapTotal += gaps[key];
+          });
+
+          const raw = (direction / DIRECTION_MAX) * 100 - gapTotal * SCORING.gapPenalty;
+          let fit = 'diff';
+          if (direction >= SCORING.directionThreshold) fit = gapTotal === 0 ? 'match' : 'gap';
+
+          return {
+            course,
+            industry,
+            role,
+            backgroundHit,
+            direction,
+            gaps,
+            gapTotal,
+            raw,
+            pct: Math.max(5, Math.min(99, Math.round(raw))),
+            fit,
+          };
+        }
+
+        function decidePath(profile, top) {
+          const hasGap = top.gapTotal > 0;
+          const basic = '基礎班 15 小時';
+          const advanced = '進階班 15 小時';
+          const check = '能力檢核';
+
+          if (profile.intent === 'alumni') {
+            return {
+              steps: [check, advanced],
+              text: hasGap
+                ? '114、115 年度完訓學員是進階班的優先招生對象，通過能力檢核就能直接修進階班。這門課和你目前的能力還有落差，檢核前先把落差補起來。'
+                : '114、115 年度完訓學員是進階班的優先招生對象，通過能力檢核就能直接修進階班。',
+            };
+          }
+          if (profile.intent === 'skilled') {
+            return hasGap
+              ? {
+                  steps: [basic, advanced],
+                  text: '你想直接挑戰企業實務題，不過先備能力還有落差。建議先修基礎班，完訓後再申請續修進階班。',
+                }
+              : {
+                  steps: [check, advanced],
+                  text: '你的先備能力已達課程建議程度，通過能力檢核後可以直接參加進階班。',
+                };
+          }
+          if (profile.intent === 'deep') {
+            return {
+              steps: [basic, advanced],
+              text: '先修基礎班，完訓後申請續修進階班，累計 30 小時。',
+            };
+          }
+          return {
+            steps: [basic],
+            text:
+              top.gapTotal >= 3
+                ? '從基礎班開始，用 15 小時弄懂這個產業在做什麼。你和這門課的先備能力落差比較大，有開設生成式 AI 共通課程的話，建議先修。'
+                : '從基礎班開始，用 15 小時弄懂這個產業在做什麼。學完想再深入，可以申請續修進階班。',
+          };
+        }
+
+        function diagnose(source) {
+          const profile = buildProfile(source);
+          const ranked = COURSES.map((course) => scoreCourse(course, profile)).sort(
+            (a, b) => b.raw - a.raw,
+          );
+          let recommended = ranked
+            .filter((r) => r.fit !== 'diff' && r.pct >= SCORING.minRecommendPct)
+            .slice(0, SCORING.maxRecommend);
+          const fallback = recommended.length === 0;
+          if (fallback) recommended = ranked.slice(0, SCORING.maxRecommend);
+
+          const top = recommended[0];
+          const personaRole = profile.roles
+            .slice()
+            .sort((a, b) => (top.course.role[b] || 0) - (top.course.role[a] || 0))[0];
+
+          return {
+            profile,
+            ranked,
+            recommended,
+            fallback,
+            top,
+            persona: PERSONAS[personaRole],
+            path: decidePath(profile, top),
+          };
+        }
+
+        /* =====================================================================
+         * 9. 作答狀態與網址
+         * ================================================================== */
+        let answers = {};
+
+        // 把作答結果編成短字串放進網址，重新整理或分享連結時可以還原結果。
+        function encodeAnswers(source) {
+          return QUESTIONS.map((q) =>
+            source[q.id].map((id) => q.options.findIndex((o) => o.id === id)).join(''),
+          ).join('-');
+        }
+
+        function decodeAnswers(code) {
+          if (typeof code !== 'string' || code.length > 64) return null;
+          const parts = code.split('-');
+          if (parts.length !== QUESTIONS.length) return null;
+          const result = {};
+          for (let i = 0; i < QUESTIONS.length; i += 1) {
+            const q = QUESTIONS[i];
+            const part = parts[i];
+            const max = q.type === 'multi' ? q.max : 1;
+            if (!/^\d+$/.test(part) || part.length > max) return null;
+            const indexes = Array.from(part, Number);
+            if (new Set(indexes).size !== indexes.length) return null;
+            if (indexes.some((n) => n >= q.options.length)) return null;
+            const picked = indexes.map((n) => q.options[n]);
+            if (picked.length > 1 && picked.some((o) => o.exclusive)) return null;
+            result[q.id] = picked.map((o) => o.id);
+          }
+          return result;
+        }
+
+        function isAnswered(q) {
+          return Array.isArray(answers[q.id]) && answers[q.id].length > 0;
+        }
+
+        /* =====================================================================
+         * 10. 畫面
+         * ================================================================== */
+        const $ = (selector, root = document) => root.querySelector(selector);
+        const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+
+        const els = {
+          intro: $('#screen-intro'),
+          quiz: $('#screen-quiz'),
+          result: $('#screen-result'),
+          resultRoot: $('#result-root'),
+          form: $('#q-form'),
+          qNo: $('#q-no'),
+          qTitle: $('#q-title'),
+          qHint: $('#q-hint'),
+          qOptions: $('#q-options'),
+          qMsg: $('#q-msg'),
+          qCount: $('#q-count'),
+          progress: $('#progress'),
+          prev: $('#prev-btn'),
+          next: $('#next-btn'),
+        };
+
+        const ACCENTS = ['--lime', '--yellow', '--pink', '--mint', '--violet', '--orange'];
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        const ICON_PATHS = {
+          arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+          back: '<path d="M19 12H5M11 6l-6 6 6 6"/>',
+          check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+          alert: '<path d="M12 6v7M12 17.5h.01"/>',
+          swap: '<path d="M7 8h12M15 4l4 4-4 4M17 16H5M9 12l-4 4 4 4"/>',
+          plus: '<path d="M12 5v14M5 12h14"/>',
+          copy: '<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/>',
+          redo: '<path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/>',
+          clock: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4.5l3 2"/>',
+          flag: '<path d="M6 21V4M6 5h11l-2.5 4L17 13H6"/>',
+          badge: '<circle cx="12" cy="9" r="5"/><path d="M9 13.5L8 21l4-2.5 4 2.5-1-7.5"/>',
+        };
+
+        function icon(name, size = 20, stroke = 3) {
+          return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="${stroke}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON_PATHS[name]}</svg>`;
+        }
+
+        function esc(value) {
+          return String(value).replace(
+            /[&<>"']/g,
+            (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch],
+          );
+        }
+
+        function burstSvg(points = 14, outer = 48, inner = 39) {
+          let d = '';
+          for (let i = 0; i < points * 2; i += 1) {
+            const angle = (Math.PI * i) / points;
+            const radius = i % 2 ? inner : outer;
+            const x = (50 + radius * Math.cos(angle)).toFixed(1);
+            const y = (50 + radius * Math.sin(angle)).toFixed(1);
+            d += `${i ? 'L' : 'M'}${x} ${y}`;
+          }
+          return `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="${d}Z"/></svg>`;
+        }
+
+        function mountBursts(root = document) {
+          $$('[data-burst]', root).forEach((el) => {
+            if (!$('svg', el)) el.insertAdjacentHTML('afterbegin', burstSvg());
+          });
+        }
+
+        /* ---------- 首頁 ---------- */
+        function renderStatic() {
+          const binds = {
+            programName: CONFIG.programName,
+            questionCount: QUESTIONS.length,
+            courseCount: COURSES.length,
+          };
+          $$('[data-bind]').forEach((el) => {
+            el.textContent = binds[el.dataset.bind];
+          });
+
+          const slogans = CONFIG.slogans.map((s) => `<span>${esc(s)}</span>`).join('');
+          $('#marquee-track').innerHTML = slogans.repeat(4);
+
+          $('#domain-list').innerHTML = Object.entries(DOMAINS)
+            .map(([key, domain]) => {
+              const count = COURSES.filter((c) => c.domain === key).length;
+              return `<li><div class="domain" style="--dc:${domain.bg};--dcf:${domain.fg}">
+                <span class="domain__count">${count} 門</span>
+                <span class="domain__name">${esc(domain.name)}</span>
+                <span class="domain__focus">${esc(domain.focus)}</span>
+              </div></li>`;
+            })
+            .join('');
+
+          if (CONFIG.organizerLine) {
+            const line = $('#organizer-line');
+            line.textContent = CONFIG.organizerLine;
+            line.hidden = false;
+          }
+          mountBursts();
+        }
+
+        /* ---------- 問卷 ---------- */
+        let advanceTimer = 0;
+        let pickedByPointer = false;
+
+        function hintOf(q) {
+          if (q.hint) return q.hint;
+          return q.type === 'multi' ? `最多選 ${q.max} 個。` : '選一個最接近的。';
+        }
+
+        // 讓選項的勾選狀態、樣式和複選上限與 answers 一致。
+        function syncOptions(q) {
+          const picked = answers[q.id] || [];
+          const full = q.type === 'multi' && picked.length >= q.max;
+          $$('input', els.qOptions).forEach((input) => {
+            const checked = picked.includes(input.value);
+            const locked = full && !checked;
+            input.checked = checked;
+            input.disabled = locked;
+            input.parentElement.classList.toggle('is-checked', checked);
+            input.parentElement.classList.toggle('is-disabled', locked);
+          });
+          return full;
+        }
+
+        function renderQuestion(index, direction) {
+          const q = QUESTIONS[index];
+          const total = QUESTIONS.length;
+          const multi = q.type === 'multi';
+
+          els.quiz.style.setProperty('--accent', `var(${ACCENTS[index % ACCENTS.length]})`);
+          els.qNo.textContent = `Q${index + 1}`;
+          els.qTitle.textContent = q.title;
+          els.qHint.textContent = hintOf(q);
+          els.qCount.textContent = `第 ${index + 1} 題／共 ${total} 題`;
+          els.qMsg.textContent = '';
+          els.prev.innerHTML = `${icon('back')}${index === 0 ? '回首頁' : '上一題'}`;
+          els.next.innerHTML =
+            index === total - 1 ? `看診斷結果${icon('arrow')}` : `下一題${icon('arrow')}`;
+
+          els.progress.setAttribute('aria-valuemax', String(total));
+          els.progress.setAttribute('aria-valuenow', String(index + 1));
+          els.progress.setAttribute('aria-valuetext', `第 ${index + 1} 題，共 ${total} 題`);
+          els.progress.innerHTML = QUESTIONS.map((_, i) => {
+            if (i < index) return '<i class="done"></i>';
+            return i === index ? '<i class="now"></i>' : '<i></i>';
+          }).join('');
+
+          els.qOptions.className = `options${multi ? ' options--multi' : ''}`;
+          els.qOptions.setAttribute('role', multi ? 'group' : 'radiogroup');
+          els.qOptions.innerHTML = q.options
+            .map(
+              (o, i) => `<label class="opt">
+                <input type="${multi ? 'checkbox' : 'radio'}" name="answer" value="${esc(o.id)}" />
+                <span class="opt__badge" aria-hidden="true">${String.fromCharCode(65 + i)}</span>
+                <span class="opt__body">
+                  <span class="opt__label">${esc(o.label)}</span>
+                  ${o.desc ? `<span class="opt__desc">${esc(o.desc)}</span>` : ''}
+                </span>
+                <span class="opt__check" aria-hidden="true">${icon('check', 18, 3.5)}</span>
+              </label>`,
+            )
+            .join('');
+          syncOptions(q);
+
+          els.form.style.setProperty('--from', direction === 'back' ? '-22px' : '22px');
+          els.form.classList.remove('is-enter');
+          void els.form.offsetWidth;
+          els.form.classList.add('is-enter');
+        }
+
+        function onOptionChange(input) {
+          const q = QUESTIONS[current.q];
+          if (q.type === 'single') {
+            answers[q.id] = [input.value];
+          } else {
+            const option = q.options.find((o) => o.id === input.value);
+            let picked = (answers[q.id] || []).filter((id) => id !== input.value);
+            if (input.checked) {
+              picked = option.exclusive
+                ? [option.id]
+                : picked.filter((id) => !optionOf(q.id, id).exclusive).concat(option.id);
+            }
+            answers[q.id] = picked.slice(0, q.max);
+          }
+          const full = syncOptions(q);
+          els.qMsg.textContent =
+            full && q.max > 1 ? `已選滿 ${q.max} 個，要換的話先取消一個。` : '';
+        }
+
+        /* ---------- 結果 ---------- */
+        function fitChip(fit) {
+          return `<span class="fit fit--${fit}">${icon(FIT[fit].icon, 16, 3.5)}${FIT[fit].label}</span>`;
+        }
+
+        function needsNothing(course) {
+          return SKILL_KEYS.every((key) => course.need[key] === 0);
+        }
+
+        function gapText(result) {
+          return SKILL_KEYS.filter((key) => result.gaps[key] > 0)
+            .map((key) => `${SKILLS[key].name}差 ${result.gaps[key]} 級`)
+            .join('、');
+        }
+
+        function guideText(result) {
+          if (result.fit === 'match') {
+            return '方向對，先備能力也到位。可以直接報名這門課，依招生簡章評選錄取。';
+          }
+          if (result.fit === 'gap') {
+            return `方向對了，先備能力還差一點（${gapText(result)}）。建議先修基礎班或共通性課程，完訓後可以申請續修進階班。`;
+          }
+          return '這門課和你的方向差異比較大，列出來給你參考；要不要報名由你決定。';
+        }
+
+        function reasonList(result, profile) {
+          const items = [];
+          if (profile.unsureIndustry) {
+            items.push({ tone: 'info', text: '產業你還在探索，這裡先用工作內容和能力來比對。' });
+          } else if (result.industry.bestWeight >= 0.7) {
+            const { label } = optionOf('industry', result.industry.best);
+            items.push({ tone: 'ok', text: `產業方向相符：你想進「${label}」。` });
+          } else {
+            items.push({ tone: 'warn', text: '這門課的產業不是你的首選。' });
+          }
+
+          if (result.role.bestWeight >= 0.7) {
+            const { short } = optionOf('role', result.role.best);
+            items.push({ tone: 'ok', text: `工作內容相符：你喜歡「${short}」。` });
+          } else {
+            items.push({ tone: 'warn', text: '工作內容和你的偏好只有部分相符。' });
+          }
+
+          if (result.backgroundHit) {
+            const { label } = optionOf('background', profile.background);
+            items.push({ tone: 'ok', text: `你的「${label}」背景對這門課有幫助。` });
+          }
+
+          if (needsNothing(result.course)) {
+            items.push({ tone: 'ok', text: '這門課不要求程式、資料或生成式 AI 基礎。' });
+          } else if (result.gapTotal === 0) {
+            items.push({ tone: 'ok', text: '三項先備能力都達到課程建議程度。' });
+          } else {
+            items.push({ tone: 'warn', text: `先備能力還有落差：${gapText(result)}。` });
+          }
+          return items;
+        }
+
+        function toneDot(tone) {
+          if (tone === 'ok') return `<span class="dot">${icon('check', 14, 4)}</span>`;
+          if (tone === 'warn') return `<span class="dot dot--warn">${icon('alert', 14, 4)}</span>`;
+          return `<span class="dot dot--info">${icon('plus', 14, 4)}</span>`;
+        }
+
+        function whyBlock(result, profile) {
+          const items = reasonList(result, profile)
+            .map((item) => `<li>${toneDot(item.tone)}<span>${esc(item.text)}</span></li>`)
+            .join('');
+          return `<div class="box"><h4>為什麼推薦這門</h4><ul class="why">${items}</ul></div>`;
+        }
+
+        function skillsBlock(result, profile) {
+          const rows = SKILL_KEYS.map((key) => {
+            const have = profile.levels[key];
+            const need = result.course.need[key];
+            const blocks = [1, 2, 3]
+              .map((n) => {
+                if (n <= have) return '<i class="on"></i>';
+                return n <= need ? '<i class="need"></i>' : '<i></i>';
+              })
+              .join('');
+            let status = '達標';
+            if (need === 0) status = '不要求';
+            else if (have < need) status = `差 ${need - have} 級`;
+            const label = `${SKILLS[key].name}：你的程度 ${have} 級，課程建議 ${need} 級，${status}`;
+            return `<div class="skill">
+              <span aria-hidden="true">${esc(SKILLS[key].name)}</span>
+              <span class="meter" role="img" aria-label="${esc(label)}">${blocks}</span>
+              <span class="skill__status" aria-hidden="true">${status}</span>
+            </div>`;
+          }).join('');
+          return `<div class="box">
+            <h4>先備能力對照</h4>
+            <div class="skills">${rows}</div>
+            <p class="legend" aria-hidden="true">
+              <span><span class="meter"><i class="on"></i></span>你的程度</span>
+              <span><span class="meter"><i class="need"></i></span>課程建議，但你還沒到</span>
+            </p>
+          </div>`;
+        }
+
+        function skillsLine(result) {
+          let text = '三項都達到課程建議程度';
+          if (needsNothing(result.course)) text = '不要求程式、資料或生成式 AI 基礎';
+          else if (result.gapTotal > 0) text = gapText(result);
+          return `<p class="skills-line">先備能力：${esc(text)}</p>`;
+        }
+
+        function scoreBadge(pct) {
+          return `<div class="score">
+            <span class="score__num"><span data-count="${pct}">${pct}</span><small>%</small></span>
+            <span class="score__label">適配度</span>
+          </div>`;
+        }
+
+        function courseCard(result, rank, profile) {
+          const { course } = result;
+          const domain = DOMAINS[course.domain];
+          const top = rank === 1;
+          const company = course.company
+            ? `<div><dt>開課企業</dt><dd>${esc(course.company)}</dd></div>`
+            : '';
+          const detail = top
+            ? `<div class="course__grid">${whyBlock(result, profile)}${skillsBlock(result, profile)}</div>`
+            : skillsLine(result);
+          return `<article class="course${top ? ' course--top' : ''}" style="--dc:${domain.bg};--dcf:${domain.fg}">
+            <header class="course__head">
+              <span class="rank">No.${rank}${top ? ' 推薦' : ''}</span>
+              <span class="tag">${esc(domain.name)}</span>
+              ${fitChip(result.fit)}
+            </header>
+            <div class="course__body">
+              <div class="course__main">
+                <div class="course__text">
+                  <h3 class="course__name">${esc(course.name)}</h3>
+                  <p class="course__blurb">${esc(course.blurb)}</p>
+                  <dl class="course__meta">
+                    <div><dt>對應職務方向</dt><dd>${esc(course.jobs)}</dd></div>
+                    ${company}
+                  </dl>
+                </div>
+                ${scoreBadge(result.pct)}
+              </div>
+              ${detail}
+              <p class="guide guide--${result.fit}">${icon(FIT[result.fit].icon, 20, 3.5)}<span>${esc(guideText(result))}</span></p>
+            </div>
+          </article>`;
+        }
+
+        function certText(profile) {
+          const base =
+            '生成式 AI 能力認證不需要程式基礎，各領域學員都能報考：電腦測驗單選 80 題、90 分鐘，70 分通過，證書有效期 2 年。';
+          const extra =
+            profile.levels.genai >= 2
+              ? '你已經常用生成式 AI，也可以看「生成式 AI 辦公室應用能力認證」，考學科加術科實作。'
+              : '';
+          return `${base}${extra}適用課程、報考資格和費用以招生簡章為準。`;
+        }
+
+        function allCourses(ranked) {
+          const byId = Object.fromEntries(ranked.map((r) => [r.course.id, r]));
+          const groups = Object.entries(DOMAINS)
+            .map(([key, domain]) => {
+              const items = COURSES.filter((c) => c.domain === key)
+                .map((c) => byId[c.id])
+                .sort((a, b) => b.raw - a.raw)
+                .map(
+                  (r) => `<li class="all__item">
+                    <span class="all__name">${esc(r.course.name)}</span>
+                    <span class="all__side">${fitChip(r.fit)}<span>${r.pct}%</span></span>
+                    <span class="bar" aria-hidden="true"><i style="--w:${r.pct}%"></i></span>
+                  </li>`,
+                )
+                .join('');
+              return `<section class="all__group" style="--dc:${domain.bg};--dcf:${domain.fg}">
+                <h3>${esc(domain.name)}</h3>
+                <ul>${items}</ul>
+              </section>`;
+            })
+            .join('');
+          return `<details class="all">
+            <summary><span>看全部 ${COURSES.length} 門課的適配度</span>${icon('plus', 24)}</summary>
+            <div class="all__body">${groups}</div>
+          </details>`;
+        }
+
+        function summaryText(diagnosis) {
+          const { profile, recommended, persona, path } = diagnosis;
+          const lines = [
+            `【${CONFIG.programName}｜課前適性診斷結果】`,
+            `職場角色：${persona.name}`,
+            '推薦課程：',
+            ...recommended.map(
+              (r, i) =>
+                `${i + 1}. 〔${DOMAINS[r.course.domain].name}〕${r.course.name}｜適配度 ${r.pct}%｜${FIT[r.fit].label}`,
+            ),
+            `建議修課路徑：${path.steps.join(' → ')}`,
+            `能力自評（0 至 3 級）：${SKILL_KEYS.map(
+              (key) => `${SKILLS[key].name} ${profile.levels[key]}`,
+            ).join('、')}`,
+          ];
+          if (/^https?:$/.test(window.location.protocol)) {
+            lines.push(`結果連結：${window.location.href}`);
+          }
+          return lines.join('\n');
+        }
+
+        async function copyText(text) {
+          try {
+            await navigator.clipboard.writeText(text);
+            return true;
+          } catch {
+            const area = document.createElement('textarea');
+            area.value = text;
+            area.setAttribute('readonly', '');
+            area.style.position = 'fixed';
+            area.style.opacity = '0';
+            document.body.appendChild(area);
+            area.select();
+            let ok = false;
+            try {
+              ok = document.execCommand('copy');
+            } catch {
+              ok = false;
+            }
+            area.remove();
+            return ok;
+          }
+        }
+
+        function countUp(root) {
+          if (reduceMotion) return;
+          $$('[data-count]', root).forEach((el) => {
+            const target = Number(el.dataset.count);
+            const start = performance.now();
+            const duration = 700;
+            const tick = (now) => {
+              const t = Math.min(1, (now - start) / duration);
+              el.textContent = String(Math.round(target * (1 - (1 - t) ** 3)));
+              if (t < 1) window.requestAnimationFrame(tick);
+            };
+            el.textContent = '0';
+            window.requestAnimationFrame(tick);
+          });
+        }
+
+        function renderResult() {
+          const diagnosis = diagnose(answers);
+          const { profile, recommended, fallback, persona, path, ranked } = diagnosis;
+          const time = TIME_TIPS[profile.time];
+
+          const tags = [];
+          if (!profile.unsureIndustry) {
+            tags.push(
+              `想進：${profile.industries.map((id) => optionOf('industry', id).label).join('、')}`,
+            );
+          }
+          tags.push(`喜歡：${profile.roles.map((id) => optionOf('role', id).short).join('、')}`);
+
+          const [first, ...rest] = recommended;
+          const signup = CONFIG.signupUrl
+            ? `<a class="btn btn--primary" href="${esc(CONFIG.signupUrl)}" target="_blank" rel="noopener">前往報名${icon('arrow')}</a>`
+            : '';
+          const fallbackNote = fallback
+            ? '<p class="lead-note">目前沒有和你的答案高度相符的課，下面是最接近的選擇。你也可以調整想進的產業或喜歡的工作內容，再測一次。</p>'
+            : '';
+          const others = rest.length
+            ? `<div class="course-row">${rest.map((r, i) => courseCard(r, i + 2, profile)).join('')}</div>`
+            : '';
+          const flow = path.steps
+            .map((step, i) => `<li>${i ? icon('arrow', 20) : ''}<b>${esc(step)}</b></li>`)
+            .join('');
+          const rounds = ROUNDS.map(
+            (round) => `<div class="round">
+              <h3>${esc(round.name)}</h3>
+              <ol>${round.steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
+            </div>`,
+          ).join('');
+
+          els.resultRoot.innerHTML = `
+            <div class="persona">
+              <p class="persona__kicker">診斷完成！你的職場角色是</p>
+              <h1 class="persona__name" id="result-title" tabindex="-1"><span>${esc(persona.name)}</span></h1>
+              <p class="persona__line">${esc(persona.line)}</p>
+              <ul class="persona__tags">${tags.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
+              <div class="burst" data-burst aria-hidden="true"><span>${COURSES.length} 門課<br />比對完成</span></div>
+            </div>
+
+            <section class="block" aria-labelledby="rec-title">
+              <h2 class="section-title" id="rec-title">最適合你的課</h2>
+              ${fallbackNote}
+              ${courseCard(first, 1, profile)}
+              ${others}
+            </section>
+
+            <div class="panels">
+              <section class="panel" aria-labelledby="path-title">
+                <h2 id="path-title">建議修課路徑</h2>
+                <ol class="flow">${flow}</ol>
+                <p>${esc(path.text)}</p>
+                <p class="note">${esc(TIER_NOTE)}</p>
+              </section>
+
+              <section class="panel" aria-labelledby="next-title">
+                <h2 id="next-title">報名前先知道</h2>
+                <ul class="todo">
+                  <li>
+                    <span class="dot${time.warn ? ' dot--warn' : ''}">${icon(time.warn ? 'alert' : 'clock', 14, 3.5)}</span>
+                    <div><b>${esc(time.title)}</b><span>${esc(time.text)}</span></div>
+                  </li>
+                  <li>
+                    <span class="dot">${icon('flag', 14, 3.5)}</span>
+                    <div><b>結訓之後</b><span>${esc(STATUS_TIPS[profile.status])}</span></div>
+                  </li>
+                  <li>
+                    <span class="dot">${icon('badge', 14, 3.5)}</span>
+                    <div><b>加考認證</b><span>${esc(certText(profile))}</span></div>
+                  </li>
+                </ul>
+              </section>
+            </div>
+
+            <section class="panel block" aria-labelledby="round-title">
+              <h2 id="round-title">兩個梯次怎麼選</h2>
+              <div class="rounds">${rounds}</div>
+            </section>
+
+            ${allCourses(ranked)}
+
+            <div class="actions">
+              ${signup}
+              <button class="btn btn--blue" type="button" id="copy-btn">${icon('copy')}複製診斷結果</button>
+              <button class="btn" type="button" id="redo-btn">${icon('redo')}重新診斷</button>
+            </div>
+            <p class="toast" id="toast" role="status"></p>
+            <p class="fineprint">作答內容只留在你的瀏覽器，不會上傳。能力對照是依你的自評計算。</p>
+          `;
+
+          mountBursts(els.resultRoot);
+          countUp(els.resultRoot);
+
+          $('#copy-btn').addEventListener('click', async () => {
+            const ok = await copyText(summaryText(diagnosis));
+            $('#toast').textContent = ok
+              ? '已複製，可以貼到報名表或傳給自己留存。'
+              : '這個瀏覽器不能自動複製，請手動選取文字。';
+          });
+          $('#redo-btn').addEventListener('click', startQuiz);
+        }
+
+        /* =====================================================================
+         * 11. 換頁與瀏覽紀錄
+         *     瀏覽紀錄可用時，上一頁手勢會回到上一題；
+         *     不可用時（例如內嵌預覽）仍能正常作答。
+         * ================================================================== */
+        let current = { screen: 'intro', depth: 0 };
+        let historyOk = true;
+
+        function urlFor(state) {
+          if (state.screen === 'result') return `#r=${state.code}`;
+          return window.location.pathname + window.location.search;
+        }
+
+        function writeHistory(method, state) {
+          if (!historyOk) return;
+          try {
+            window.history[method](state, '', urlFor(state));
+          } catch {
+            try {
+              window.history[method](state, '');
+            } catch {
+              historyOk = false;
+            }
+          }
+        }
+
+        function show(state, direction) {
+          window.clearTimeout(advanceTimer);
+          let next = state;
+          if (next.screen === 'result') {
+            const restored = decodeAnswers(next.code);
+            if (restored) answers = restored;
+            else next = { screen: 'intro', depth: next.depth };
+          }
+          if (next.screen === 'quiz' && !(next.q >= 0 && next.q < QUESTIONS.length)) {
+            next = { screen: 'intro', depth: next.depth };
+          }
+          current = next;
+
+          els.intro.hidden = next.screen !== 'intro';
+          els.quiz.hidden = next.screen !== 'quiz';
+          els.result.hidden = next.screen !== 'result';
+
+          let heading = $('#intro-title');
+          if (next.screen === 'quiz') {
+            renderQuestion(next.q, direction);
+            heading = els.qTitle;
+          } else if (next.screen === 'result') {
+            renderResult();
+            heading = $('#result-title');
+          }
+          window.scrollTo(0, 0);
+          heading.focus({ preventScroll: true });
+        }
+
+        function navigate(state) {
+          const next = { ...state, depth: (current.depth || 0) + 1 };
+          writeHistory('pushState', next);
+          show(next, 'forward');
+        }
+
+        function startQuiz() {
+          answers = {};
+          navigate({ screen: 'quiz', q: 0 });
+        }
+
+        function goNext() {
+          window.clearTimeout(advanceTimer);
+          const q = QUESTIONS[current.q];
+          if (!isAnswered(q)) {
+            els.qMsg.textContent = '先選一個答案，再往下一題。';
+            return;
+          }
+          if (current.q < QUESTIONS.length - 1) {
+            navigate({ screen: 'quiz', q: current.q + 1 });
+            return;
+          }
+          const missing = QUESTIONS.findIndex((item) => !isAnswered(item));
+          if (missing >= 0) {
+            navigate({ screen: 'quiz', q: missing });
+            return;
+          }
+          navigate({ screen: 'result', code: encodeAnswers(answers) });
+        }
+
+        function goPrev() {
+          window.clearTimeout(advanceTimer);
+          if (current.q === 0) {
+            navigate({ screen: 'intro' });
+          } else if (historyOk && current.depth > 0) {
+            window.history.back();
+          } else {
+            show({ screen: 'quiz', q: current.q - 1, depth: 0 }, 'back');
+          }
+        }
+
+        /* =====================================================================
+         * 12. 啟動
+         * ================================================================== */
+        function init() {
+          renderStatic();
+
+          $$('[data-action="start"]').forEach((button) =>
+            button.addEventListener('click', startQuiz),
+          );
+          $('#brand-home').addEventListener('click', () => {
+            if (current.screen !== 'intro') navigate({ screen: 'intro' });
+          });
+
+          els.form.addEventListener('submit', (event) => {
+            event.preventDefault();
+            goNext();
+          });
+          els.prev.addEventListener('click', goPrev);
+
+          // 用滑鼠或手指點單選題會自動跳下一題；用鍵盤選則留在原題，按「下一題」才前進。
+          els.qOptions.addEventListener('pointerdown', () => {
+            pickedByPointer = true;
+          });
+          els.qOptions.addEventListener('keydown', () => {
+            pickedByPointer = false;
+          });
+          els.qOptions.addEventListener('change', (event) => {
+            if (event.target.matches('input')) onOptionChange(event.target);
+          });
+          els.qOptions.addEventListener('click', (event) => {
+            if (!event.target.matches('input[type="radio"]') || !pickedByPointer) return;
+            pickedByPointer = false;
+            window.clearTimeout(advanceTimer);
+            advanceTimer = window.setTimeout(goNext, reduceMotion ? 120 : 340);
+          });
+
+          window.addEventListener('popstate', (event) => {
+            const state =
+              event.state && event.state.screen ? event.state : { screen: 'intro', depth: 0 };
+            const direction = (state.depth || 0) < (current.depth || 0) ? 'back' : 'forward';
+            show(state, direction);
+          });
+
+          const match = /^#r=([\d-]+)$/.exec(window.location.hash);
+          const initial =
+            match && decodeAnswers(match[1])
+              ? { screen: 'result', code: match[1], depth: 0 }
+              : { screen: 'intro', depth: 0 };
+          writeHistory('replaceState', initial);
+          if (initial.screen === 'result') show(initial, 'forward');
+        }
+
+        init();
+      })();
+    </script>
+  </body>
+</html>
